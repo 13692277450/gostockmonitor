@@ -1,0 +1,24 @@
+{
+  "stocks": [
+    {
+      "code": "601375",
+      "name": "中原证券",
+      "market": "SZ"
+    },
+    {
+      "code": "600369",
+      "name": "西南证券",
+      "market": "SH"
+    },
+    {
+      "code": "601992",
+      "name": "金隅集团",
+      "market": "SH"
+    }
+  ],
+  "refresh_interval": 20,
+  "token": "YOUR_TOKEN_HERE",
+  "timeframe": "d",
+  "rights_adjustment": "n",
+  "limit": 1
+}
